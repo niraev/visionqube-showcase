@@ -6,7 +6,7 @@
 
 ## What it does
 
-A trader draws their plan on a chart (the price lines where they would add to the position or add margin) and uploads the screenshots. VisionQube reads those lines and turns them into a structured plan file. [DCAQube](https://github.com/niraev/dcaqube-showcase) loads that file, and the trader adds the position, budget and exchange details there to model liquidation risk.
+A trader draws their plan on a chart (the price lines where they would add to the position or add margin) and uploads the screenshots. VisionQube reads those lines and turns them into a structured plan file. The trader checks the file and uses it to model liquidation risk.
 
 The hard part is not calling a vision model. It is **not trusting it**:
 
